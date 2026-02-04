@@ -1,0 +1,16 @@
+{
+  "name": "CFW Material Tracker",
+  "short_name": "Tracker",
+  "description": "Track material registration and worker dispatches.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#2196F3",
+  "theme_color": "#2196F3",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1048/1048329.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
